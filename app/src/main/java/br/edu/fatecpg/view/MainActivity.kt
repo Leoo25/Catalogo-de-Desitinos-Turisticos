@@ -43,7 +43,7 @@ class MainActivity : AppCompatActivity() {
 
         }
         irCadastro.setOnClickListener{
-            val intent = Intent(this, CadastroActivity::class.java)
+            val intent = Intent(this, CadastrarDestinoActivity::class.java)
             startActivity(intent)
         }
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
