@@ -48,3 +48,5 @@ XML
 Clonar o repositório
 Abrir no Android Studio
 Executar em um emulador ou dispositivo físico
+Login: alee
+Senha: 123
